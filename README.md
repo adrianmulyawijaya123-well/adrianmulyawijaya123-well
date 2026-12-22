@@ -1,16 +1,15 @@
-## Hi there 👋
+### Halo, gua ADRIAN MULYA WIJAYA! 👋
+Mahasiswa Teknik Informatika semester 5 yang fokus membangun karier sebagai **Data Analyst** untuk mengubah data mentah menjadi *business insight* (terutama di bidang Finance & E-Commerce).
 
-<!--
-**adrianmulyawijaya123-well/adrianmulyawijaya123-well** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+#### 🛠️ Tools & Tech Stack
+- **Database & Query:** SQL (SQLite, PostgreSQL)
+- **Spreadsheet:** Microsoft Excel / Google Sheets
+- **Sedang Dikejar:** Python (Pandas, Matplotlib), Power BI & DAX
 
-Here are some ideas to get you started:
+#### 📌 Portofolio Proyek
+- *[Coming Soon]* E-Commerce Sales & Profit Analysis (SQL)
+- *[Coming Soon]* Customer Retention & RFM Segmentation (Python + SQL)
+- *[Coming Soon]* Sales Performance Dashboard (Power BI)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📫 Terhubung dengan Gua
+- **LinkedIn:** [Klik di sini](www.linkedin.com/in/adrian-mulya-wijaya-2836182b4)
