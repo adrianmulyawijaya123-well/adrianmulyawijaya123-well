@@ -12,4 +12,4 @@ Mahasiswa Teknik Informatika semester 5 yang fokus membangun karier sebagai **Da
 - *[Coming Soon]* Sales Performance Dashboard (Power BI)
 
 #### 📫 Terhubung dengan Gua
-- **LinkedIn:** [Klik di sini](www.linkedin.com/in/adrian-mulya-wijaya-2836182b4)
+- **LinkedIn:** [Klik di sini]([www.linkedin.com/in/adrian-mulya-wijaya-2836182b4])
